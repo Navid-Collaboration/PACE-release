@@ -108,4 +108,6 @@ Redistribution, resale, modification, reverse engineering, and derivative works 
 
 ## Support
 
-Use the release page for downloads and checksums. Keep your original ADY files and generated outputs backed up before making AVR changes.
+Use GitHub Issues in the public PACE repository for bug reports, questions, and feature requests. Use the release page for downloads and checksums.
+
+Keep your original ADY files and generated outputs backed up before making AVR changes.

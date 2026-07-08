@@ -7,9 +7,10 @@ Licensors:
 - Navid Mahmood
 - Chris Walter
 
-Contact: To be finalized before public release.
+Support/contact:
+Please use GitHub Issues in the public PACE repository for bug reports, questions, and feature requests.
 
-Jurisdiction: TODO: Final governing jurisdiction before public release.
+Jurisdiction: State of Indiana, United States.
 
 This End User License Agreement ("Agreement") governs your use of PACE ("Software"). By downloading, installing, launching, or using the Software, you agree to this Agreement. If you do not agree, do not use the Software.
 
@@ -88,7 +89,7 @@ Their appearance in this documentation identifies compatible products and workfl
 
 ## 13. Governing Law
 
-This Agreement is governed by the laws of the jurisdiction listed above, without regard to conflict-of-law principles.
+This Agreement shall be governed by and construed in accordance with the laws of the State of Indiana, United States, without regard to conflict-of-law principles.
 
 ## 14. Severability
 
