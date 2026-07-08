@@ -1,0 +1,76 @@
+# Installing PACE
+
+## Requirements
+
+- A supported calibration file (`.ady`) for Denon and Marantz AVRs, exported from the Audyssey MultEQ Editor app or MultEQ app
+- Room EQ Wizard (REW) installed
+- REW API server enabled and reachable locally
+- A local browser
+- The packaged PACE release for your operating system
+
+## Download
+
+Download the correct ZIP package from the latest GitHub Release:
+
+- macOS: `PACE-macOS.zip`
+- Windows: `PACE-Windows.zip`
+- Linux: `PACE-Linux.zip`
+
+Optionally verify the SHA256 checksum listed with the release.
+
+## macOS
+
+1. Download `PACE-macOS.zip`.
+2. Unzip the file.
+3. Open the extracted `PACE-macOS` folder.
+4. Run `launch-pace.command`.
+5. If macOS blocks the launcher:
+   - Open **System Settings > Privacy & Security**.
+   - Choose **Open Anyway** for `launch-pace.command`.
+   - Relaunch PACE.
+6. Open the URL shown in the terminal.
+
+## Windows
+
+1. Download `PACE-Windows.zip`.
+2. Unzip the file.
+3. Open the extracted `PACE-Windows` folder.
+4. Run `launch-pace.cmd`.
+5. Open the URL shown in the terminal.
+
+## Linux
+
+1. Download `PACE-Linux.zip`.
+2. Unzip the file.
+3. Open a terminal in the extracted `PACE-Linux` folder.
+4. Run:
+
+```bash
+./launch-pace.sh
+```
+
+5. Open the URL shown in the terminal.
+
+## REW Setup
+
+Before running calibration:
+
+1. Open REW.
+2. Enable the REW API server.
+3. Confirm the API is reachable at the configured local address.
+4. Keep REW open while PACE is running.
+
+## Basic Workflow
+
+1. Launch PACE.
+2. Load an ADY file exported from the Audyssey MultEQ Editor app or MultEQ app.
+3. Review detected speaker layout.
+4. Prepare/import measurements through REW.
+5. Review calibration readiness.
+6. Run calibration.
+7. Download the final ADY.
+8. Optionally review the report, export the REW workspace, or apply XO Override.
+
+## Notes
+
+Keep the terminal window open while PACE is active. Closing it stops the local helper process.
