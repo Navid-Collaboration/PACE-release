@@ -2,9 +2,10 @@
 
 ## Requirements
 
-- A supported calibration file (`.ady`) for Denon and Marantz AVRs, exported from the Audyssey MultEQ Editor app or MultEQ app
-- Room EQ Wizard (REW) installed
-- REW API server enabled and reachable locally
+- A supported Denon or Marantz AVR
+- A supported calibration file (`.ady`) exported from the Audyssey MultEQ Editor app or compatible MultEQ app
+- Latest stable Room EQ Wizard (REW) installed
+- REW API server enabled before launching PACE
 - A local browser
 - Node.js LTS installed before launching PACE. Install the current Node.js LTS release from https://nodejs.org/.
 - The packaged PACE release for your operating system
@@ -57,12 +58,12 @@ Optionally verify the SHA256 checksum listed with the release.
 
 ## REW Setup
 
-Before running calibration:
+Before launching PACE:
 
 1. Open REW.
 2. Enable the REW API server.
 3. Open **Preferences > View** and set **Maximum measurements** to `1000`.
-4. Confirm the API is reachable at the configured local address.
+4. Confirm REW remains open and reachable locally.
 5. Keep REW open while PACE is running.
 
 PACE can create many measurements during calibration and analysis. Increasing the maximum measurement limit allows REW to retain large calibration sessions and prevents measurement limits from interrupting PACE workflows.
@@ -70,13 +71,13 @@ PACE can create many measurements during calibration and analysis. Increasing th
 ## Basic Workflow
 
 1. Launch PACE.
-2. Load an ADY file exported from the Audyssey MultEQ Editor app or MultEQ app.
+2. Load an ADY file exported from the Audyssey MultEQ Editor app or compatible MultEQ app.
 3. Review detected speaker layout.
 4. Prepare/import measurements through REW.
 5. Review calibration readiness.
 6. Run calibration.
-7. Download the final ADY.
-8. Optionally review the report, export the REW workspace, or apply XO Override.
+7. Download the Final ADY.
+8. Optionally review the report, export the REW workspace, or use Post-calibration XO Override.
 
 ## Notes
 

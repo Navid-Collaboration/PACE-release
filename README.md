@@ -2,7 +2,7 @@
 
 PACE is a cross-platform room calibration application for Denon and Marantz AVRs, providing an integrated ADY-to-REW workflow, advanced calibration controls, and post-calibration analysis tools.
 
-PACE provides a guided local workflow for loading `.ady` files exported from the Audyssey MultEQ Editor app or MultEQ app, preparing measurements in REW, running calibration, reviewing results, and downloading generated calibration outputs.
+PACE provides a guided local workflow for loading `.ady` files exported from the Audyssey MultEQ Editor app or compatible MultEQ app, preparing measurements in REW, running calibration, reviewing results, and downloading generated calibration outputs.
 
 ## Downloads
 
@@ -17,8 +17,9 @@ Available packages:
 ## Requirements
 
 - Node.js LTS installed before launching PACE. Install the current Node.js LTS release from https://nodejs.org/.
-- Room EQ Wizard (REW) installed with the REW API server enabled.
-- A supported `.ady` file exported from the Audyssey MultEQ Editor app or MultEQ app.
+- Latest stable Room EQ Wizard (REW) installed with the REW API server enabled before launching PACE.
+- A supported Denon or Marantz AVR.
+- A supported `.ady` file exported from the Audyssey MultEQ Editor app or compatible MultEQ app.
 
 ## Features
 
@@ -27,7 +28,7 @@ Available packages:
 PACE simplifies the complete calibration process from start to finish.
 
 - Guided ADY-to-REW workflow with automatic preparation and measurement management.
-- Support for `.ady` files exported from the Audyssey MultEQ Editor app or MultEQ app.
+- Support for `.ady` files exported from the Audyssey MultEQ Editor app or compatible MultEQ app.
 - Recent ADY recall with one-click reopening of the last five calibration sessions.
 - Built-in local ADY cache allowing previously used calibrations to be reopened instantly.
 - Save and reload complete calibration sessions using `.pace-config.json`.
@@ -93,7 +94,7 @@ See [INSTALL.md](INSTALL.md).
 
 ## REW Setup
 
-Before using PACE, open REW and enable the REW API server.
+Before launching PACE, open REW and enable the REW API server.
 
 PACE can create many measurements during calibration and analysis. In REW, open **Preferences > View** and set **Maximum measurements** to `1000` so REW can retain large calibration sessions without interrupting the workflow.
 
