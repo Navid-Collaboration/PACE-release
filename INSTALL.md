@@ -6,6 +6,7 @@
 - Room EQ Wizard (REW) installed
 - REW API server enabled and reachable locally
 - A local browser
+- Node.js LTS installed before launching PACE. Install the current Node.js LTS release from https://nodejs.org/.
 - The packaged PACE release for your operating system
 
 ## Download
@@ -20,36 +21,39 @@ Optionally verify the SHA256 checksum listed with the release.
 
 ## macOS
 
-1. Download `PACE-macOS.zip`.
-2. Unzip the file.
-3. Open the extracted `PACE-macOS` folder.
-4. Run `launch-pace.command`.
-5. If macOS blocks the launcher:
+1. Install the current Node.js LTS release from https://nodejs.org/.
+2. Download `PACE-macOS.zip`.
+3. Unzip the file.
+4. Open the extracted `PACE-macOS` folder.
+5. Run `launch-pace.command`.
+6. If macOS blocks the launcher:
    - Open **System Settings > Privacy & Security**.
    - Choose **Open Anyway** for `launch-pace.command`.
    - Relaunch PACE.
-6. Open the URL shown in the terminal.
+7. Open the URL shown in the terminal.
 
 ## Windows
 
-1. Download `PACE-Windows.zip`.
-2. Unzip the file.
-3. Open the extracted `PACE-Windows` folder.
-4. Run `launch-pace.cmd`.
-5. Open the URL shown in the terminal.
+1. Install the current Node.js LTS release from https://nodejs.org/.
+2. Download `PACE-Windows.zip`.
+3. Unzip the file.
+4. Open the extracted `PACE-Windows` folder.
+5. Run `launch-pace.cmd`.
+6. Open the URL shown in the terminal.
 
 ## Linux
 
-1. Download `PACE-Linux.zip`.
-2. Unzip the file.
-3. Open a terminal in the extracted `PACE-Linux` folder.
-4. Run:
+1. Install the current Node.js LTS release from https://nodejs.org/.
+2. Download `PACE-Linux.zip`.
+3. Unzip the file.
+4. Open a terminal in the extracted `PACE-Linux` folder.
+5. Run:
 
 ```bash
 ./launch-pace.sh
 ```
 
-5. Open the URL shown in the terminal.
+6. Open the URL shown in the terminal.
 
 ## REW Setup
 
@@ -74,3 +78,5 @@ Before running calibration:
 ## Notes
 
 Keep the terminal window open while PACE is active. Closing it stops the local helper process.
+
+If the launcher says Node.js is missing, install the current Node.js LTS release from https://nodejs.org/ and run the launcher again.

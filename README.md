@@ -14,6 +14,12 @@ Available packages:
 - `PACE-Windows.zip`
 - `PACE-Linux.zip`
 
+## Requirements
+
+- Node.js LTS installed before launching PACE. Install the current Node.js LTS release from https://nodejs.org/.
+- Room EQ Wizard (REW) installed with the REW API server enabled.
+- A supported `.ady` file exported from the Audyssey MultEQ Editor app or MultEQ app.
+
 ## Features
 
 ### Streamlined Calibration Workflow
