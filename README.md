@@ -91,6 +91,12 @@ Current public release: PACE v1.0.
 
 See [INSTALL.md](INSTALL.md).
 
+## REW Setup
+
+Before using PACE, open REW and enable the REW API server.
+
+PACE can create many measurements during calibration and analysis. In REW, open **Preferences > View** and set **Maximum measurements** to `1000` so REW can retain large calibration sessions without interrupting the workflow.
+
 ## Third-Party Compatibility
 
 PACE is independent software and is not affiliated with or endorsed by:

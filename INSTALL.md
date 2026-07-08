@@ -61,8 +61,11 @@ Before running calibration:
 
 1. Open REW.
 2. Enable the REW API server.
-3. Confirm the API is reachable at the configured local address.
-4. Keep REW open while PACE is running.
+3. Open **Preferences > View** and set **Maximum measurements** to `1000`.
+4. Confirm the API is reachable at the configured local address.
+5. Keep REW open while PACE is running.
+
+PACE can create many measurements during calibration and analysis. Increasing the maximum measurement limit allows REW to retain large calibration sessions and prevents measurement limits from interrupting PACE workflows.
 
 ## Basic Workflow
 
