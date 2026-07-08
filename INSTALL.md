@@ -1,16 +1,20 @@
 # Installing PACE
 
-## Requirements
+This guide covers everything needed to install and launch PACE for the first time.
 
-- A supported Denon or Marantz AVR
-- A supported calibration file (`.ady`) exported from the Audyssey MultEQ Editor app or compatible MultEQ app
-- Latest stable Room EQ Wizard (REW) installed
-- REW API server enabled before launching PACE
-- A local browser
-- Node.js LTS installed before launching PACE. Install the current Node.js LTS release from https://nodejs.org/.
-- The packaged PACE release for your operating system
+## Prerequisites
 
-## Download
+Before launching PACE, make sure you have:
+
+- A supported Denon or Marantz AVR.
+- A supported calibration file (`.ady`) exported from the Audyssey MultEQ Editor app or compatible MultEQ app.
+- The latest stable Room EQ Wizard (REW) installed.
+- The REW API server enabled before launching PACE.
+- A local browser.
+- Node.js LTS installed from https://nodejs.org/.
+- The packaged PACE release for your operating system.
+
+## Download PACE
 
 Download the correct ZIP package from the latest GitHub Release:
 
@@ -18,11 +22,23 @@ Download the correct ZIP package from the latest GitHub Release:
 - Windows: `PACE-Windows.zip`
 - Linux: `PACE-Linux.zip`
 
-Optionally verify the SHA256 checksum listed with the release.
+Checksums are provided in the repository for release verification.
 
-## macOS
+## REW Setup
 
-1. Install the current Node.js LTS release from https://nodejs.org/.
+Before launching PACE:
+
+1. Open REW.
+2. Enable the REW API server.
+3. Open **Preferences > View**.
+4. Set **Maximum measurements** to `1000`.
+5. Keep REW open while PACE is running.
+
+PACE can create many measurements during calibration and analysis. Increasing this limit allows REW to retain large calibration sessions and prevents measurement limits from interrupting PACE workflows.
+
+## macOS Installation
+
+1. Install Node.js LTS from https://nodejs.org/.
 2. Download `PACE-macOS.zip`.
 3. Unzip the file.
 4. Open the extracted `PACE-macOS` folder.
@@ -33,18 +49,18 @@ Optionally verify the SHA256 checksum listed with the release.
    - Relaunch PACE.
 7. Open the URL shown in the terminal.
 
-## Windows
+## Windows Installation
 
-1. Install the current Node.js LTS release from https://nodejs.org/.
+1. Install Node.js LTS from https://nodejs.org/.
 2. Download `PACE-Windows.zip`.
 3. Unzip the file.
 4. Open the extracted `PACE-Windows` folder.
 5. Run `launch-pace.cmd`.
 6. Open the URL shown in the terminal.
 
-## Linux
+## Linux Installation
 
-1. Install the current Node.js LTS release from https://nodejs.org/.
+1. Install Node.js LTS from https://nodejs.org/.
 2. Download `PACE-Linux.zip`.
 3. Unzip the file.
 4. Open a terminal in the extracted `PACE-Linux` folder.
@@ -54,33 +70,44 @@ Optionally verify the SHA256 checksum listed with the release.
 ./launch-pace.sh
 ```
 
+If needed, make the launcher executable first:
+
+```bash
+chmod +x launch-pace.sh
+```
+
 6. Open the URL shown in the terminal.
 
-## REW Setup
+## Launching PACE
 
-Before launching PACE:
+PACE runs locally. When you start the launcher, it starts the local PACE process and prints a browser URL.
 
-1. Open REW.
-2. Enable the REW API server.
-3. Open **Preferences > View** and set **Maximum measurements** to `1000`.
-4. Confirm REW remains open and reachable locally.
-5. Keep REW open while PACE is running.
+Keep the terminal or console window open while PACE is active. Closing it stops PACE.
 
-PACE can create many measurements during calibration and analysis. Increasing the maximum measurement limit allows REW to retain large calibration sessions and prevents measurement limits from interrupting PACE workflows.
+## Common Installation Problems
 
-## Basic Workflow
+### Node.js Is Missing
 
-1. Launch PACE.
-2. Load an ADY file exported from the Audyssey MultEQ Editor app or compatible MultEQ app.
-3. Review detected speaker layout.
-4. Prepare/import measurements through REW.
-5. Review calibration readiness.
-6. Run calibration.
-7. Download the Final ADY.
-8. Optionally review the report, export the REW workspace, or use Post-calibration XO Override.
+Install Node.js LTS from https://nodejs.org/, then run the launcher again.
 
-## Notes
+### Browser Does Not Open
 
-Keep the terminal window open while PACE is active. Closing it stops the local helper process.
+Open the URL shown in the terminal manually. By default, PACE uses:
 
-If the launcher says Node.js is missing, install the current Node.js LTS release from https://nodejs.org/ and run the launcher again.
+```text
+http://127.0.0.1:8765/app/index.html?fetchMode=proxy
+```
+
+### macOS Security Prompt
+
+macOS may block `launch-pace.command` the first time you run it.
+
+If that happens, open **System Settings > Privacy & Security**, choose **Open Anyway**, then relaunch PACE.
+
+### Terminal Was Closed
+
+Launch PACE again. The terminal or console window must stay open while PACE is running.
+
+### REW API Unavailable
+
+Open REW, enable the REW API server, and keep REW open before launching PACE. If PACE still cannot connect, restart REW and relaunch PACE.

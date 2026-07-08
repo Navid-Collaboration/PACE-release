@@ -2,101 +2,56 @@
 
 PACE is a cross-platform room calibration application for Denon and Marantz AVRs, providing an integrated ADY-to-REW workflow, advanced calibration controls, and post-calibration analysis tools.
 
-PACE provides a guided local workflow for loading `.ady` files exported from the Audyssey MultEQ Editor app or compatible MultEQ app, preparing measurements in REW, running calibration, reviewing results, and downloading generated calibration outputs.
+PACE helps home theater users move from an Audyssey calibration file to a reviewed, generated ADY output with a guided workflow, REW integration, reusable configuration files, and post-calibration review tools.
 
-## Downloads
+## Key Features
 
-Download the latest release from the GitHub Releases page.
+- Guided workflow for `.ady` files exported from the Audyssey MultEQ Editor app or compatible MultEQ app.
+- REW integration for measurement preparation, calibration, and workspace export.
+- Automatic speaker layout detection and calibration readiness checks.
+- Recent ADY recall and local ADY caching for faster repeat sessions.
+- Save and reload calibration setups using `.pace-config.json`.
+- Per-speaker-group target curves, PEQ management, and crossover controls.
+- Pre-calibration crossover overrides.
+- Post-calibration XO Override for crossover changes without rerunning a full calibration.
+- Final ADY and Override ADY downloads.
+- Calibration reports, logs, generated artifacts, and REW `.mdat` workspace export.
 
-Available packages:
+## Supported Platforms
+
+PACE is distributed as ZIP packages for:
+
+- macOS
+- Windows
+- Linux
+
+Available downloads:
 
 - `PACE-macOS.zip`
 - `PACE-Windows.zip`
 - `PACE-Linux.zip`
 
-## Requirements
+Download the latest package from [GitHub Releases](https://github.com/Navid-Collaboration/PACE/releases).
 
-- Node.js LTS installed before launching PACE. Install the current Node.js LTS release from https://nodejs.org/.
-- Latest stable Room EQ Wizard (REW) installed with the REW API server enabled before launching PACE.
+## Before You Start
+
+You need:
+
 - A supported Denon or Marantz AVR.
 - A supported `.ady` file exported from the Audyssey MultEQ Editor app or compatible MultEQ app.
+- The latest stable Room EQ Wizard (REW), with the REW API server enabled before launching PACE.
+- Node.js LTS installed from https://nodejs.org/.
+- A local browser.
 
-## Features
+PACE can create many measurements during calibration and analysis. In REW, open **Preferences > View** and set **Maximum measurements** to `1000` before using PACE.
 
-### Streamlined Calibration Workflow
+## Documentation
 
-PACE simplifies the complete calibration process from start to finish.
-
-- Guided ADY-to-REW workflow with automatic preparation and measurement management.
-- Support for `.ady` files exported from the Audyssey MultEQ Editor app or compatible MultEQ app.
-- Recent ADY recall with one-click reopening of the last five calibration sessions.
-- Built-in local ADY cache allowing previously used calibrations to be reopened instantly.
-- Save and reload complete calibration sessions using `.pace-config.json`.
-- Layout-aware configuration filenames that automatically include detected speaker layouts and selected calibration options.
-- Configuration compatibility validation that prevents applying settings to the wrong ADY or speaker layout.
-- Automatic REW `.mdat` workspace export after every calibration.
-- Enhanced completion screen providing direct access to:
-  - Final ADY
-  - Override ADY
-  - Calibration report
-  - Logs
-  - Generated artifacts
-
-### Advanced Calibration Control
-
-PACE provides significantly more control over the calibration process.
-
-- Per-speaker-group custom target curves.
-- Pre-calibration crossover overrides.
-- Post-calibration XO Override allowing crossover adjustments without rerunning the full calibration.
-- Multi-group XO Override support.
-- Automatic Override ADY generation.
-- Enhanced PEQ import and management.
-- Target curve validation before calibration.
-- Persistent calibration configurations reusable across multiple sessions.
-
-### Post-Calibration Analysis
-
-PACE continues providing useful tools after calibration completes.
-
-- Comprehensive calibration report.
-- Speaker layout summary.
-- Calibration option summary.
-- Crossover decision reporting.
-- XO confidence indicators.
-- Generated artifact management.
-- Final ADY download.
-- Override ADY download.
-- REW workspace export.
-- Complete calibration logs.
-
-### Modern User Experience
-
-PACE is designed to make calibration easier, safer, and faster.
-
-- Automatic speaker layout detection.
-- Guided workflow.
-- Calibration readiness indicators.
-- Improved validation and mismatch detection.
-- Recent ADY history.
-- Cross-platform packaged application for:
-  - macOS
-  - Windows
-  - Linux
-
-## Current Release
-
-Current public release: PACE v1.0.
-
-## Installation
-
-See [INSTALL.md](INSTALL.md).
-
-## REW Setup
-
-Before launching PACE, open REW and enable the REW API server.
-
-PACE can create many measurements during calibration and analysis. In REW, open **Preferences > View** and set **Maximum measurements** to `1000` so REW can retain large calibration sessions without interrupting the workflow.
+- **[Installation Guide](INSTALL.md)** — Installing PACE and configuring prerequisites.
+- **[Getting Started](GETTING_STARTED.md)** — Your first calibration workflow.
+- **[FAQ](FAQ.md)** — Common questions and troubleshooting.
+- **[Changelog](CHANGELOG.md)** — Version history.
+- **[License](EULA.md)** — End User License Agreement.
 
 ## Third-Party Compatibility
 
@@ -121,6 +76,6 @@ Redistribution, resale, modification, reverse engineering, and derivative works 
 
 ## Support
 
-Use GitHub Issues in the public PACE repository for bug reports, questions, and feature requests. Use the release page for downloads and checksums.
+Use GitHub Issues in the public PACE repository for bug reports, questions, and feature requests.
 
 Keep your original ADY files and generated outputs backed up before making AVR changes.

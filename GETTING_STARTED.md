@@ -1,0 +1,122 @@
+# Getting Started
+
+This guide walks a new PACE user through their first calibration workflow after installation.
+
+## Typical Workflow
+
+```text
+Launch PACE
+->
+Load ADY
+->
+Review speaker layout
+->
+Prepare/import REW measurements
+->
+Review readiness
+->
+Run calibration
+->
+Download Final ADY
+->
+Optional: review report, export REW workspace, apply Post-calibration XO Override, download Override ADY
+```
+
+## 1. Launch PACE
+
+Start PACE using the launcher for your platform. Keep the terminal or console window open while PACE is running.
+
+PACE opens in your browser at a local address.
+
+## 2. Load ADY
+
+Load a supported `.ady` file exported from the Audyssey MultEQ Editor app or compatible MultEQ app.
+
+PACE reads the file, detects the speaker layout, and prepares the calibration workflow.
+
+## 3. Review Speaker Layout
+
+After loading the ADY, confirm that PACE detected the expected speaker layout and channel count.
+
+Do not continue if the detected layout does not match the AVR setup you intend to calibrate.
+
+## 4. Prepare and Import REW Measurements
+
+PACE guides the ADY-to-REW workflow and imports the measurements needed for calibration.
+
+Keep REW open while this runs. For best results, make sure REW is not minimized or heavily backgrounded during measurement import.
+
+## 5. Review Readiness
+
+PACE shows readiness indicators before calibration begins. Review warnings or missing items before starting the run.
+
+This step helps prevent using the wrong ADY, wrong speaker layout, missing measurements, or incomplete configuration.
+
+## 6. Run Calibration
+
+Start calibration when PACE reports that the setup is ready.
+
+The live status and log show progress during long-running stages.
+
+## 7. Download Final ADY
+
+When calibration completes, download the Final ADY and review the completed-run screen.
+
+Keep the original ADY and generated ADY backed up before applying any file to your AVR.
+
+## Optional Post-Calibration Tools
+
+### Calibration Report
+
+PACE generates a report summarizing the run, speaker layout, selected options, crossover decisions, confidence indicators, generated outputs, and available downloads.
+
+### REW Workspace Export
+
+After calibration, PACE can export the REW workspace as an `.mdat` file for later review.
+
+### Post-Calibration XO Override
+
+XO Override lets you adjust crossover choices after calibration without rerunning the full calibration.
+
+You can apply one or more crossover changes, generate an Override ADY, and download it from the completed-run screen.
+
+## Recent ADY Recall and ADY Cache
+
+PACE remembers recently used ADY files for faster reopening.
+
+PACE also keeps a local cache of ADY data so previously used calibrations can reopen quickly.
+
+## Configuration Files
+
+PACE can save and reload calibration setups using `.pace-config.json` files.
+
+Configuration files are layout-aware. PACE validates that a configuration matches the loaded ADY and speaker layout before applying it.
+
+## Target Curves
+
+PACE supports per-speaker-group custom target curves.
+
+Target curve files are validated before calibration so invalid or mismatched files can be corrected before the run starts.
+
+## PEQ Management
+
+PACE supports PEQ import and management as part of the calibration workflow.
+
+Review imported PEQ data before running calibration.
+
+## Pre-Calibration XO Overrides
+
+Pre-calibration crossover overrides let you set crossover choices before the calibration run.
+
+PACE records these choices in the calibration setup and report.
+
+## Reports and Artifacts
+
+After calibration, PACE provides access to:
+
+- Final ADY
+- Override ADY, if generated
+- Calibration report
+- Run log
+- Generated artifacts
+- REW workspace export
