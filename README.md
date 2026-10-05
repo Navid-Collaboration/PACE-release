@@ -31,19 +31,11 @@ Available downloads:
 - `PACE-Windows.zip`
 - `PACE-Linux.zip`
 
-Download the latest package from [GitHub Releases](https://github.com/Navid-Collaboration/PACE/releases).
+**[Download the latest release](https://github.com/Navid-Collaboration/PACE/releases/latest)**
 
 ## Before You Start
 
-You need:
-
-- A supported Denon or Marantz AVR.
-- A supported `.ady` file exported from the Audyssey MultEQ Editor app or compatible MultEQ app.
-- The latest stable Room EQ Wizard (REW), with the REW API server enabled before launching PACE.
-- Node.js LTS installed from https://nodejs.org/.
-- A local browser.
-
-PACE can create many measurements during calibration and analysis. In REW, open **Preferences > View** and set **Maximum measurements** to `1000` before using PACE.
+You need a supported Denon or Marantz AVR, a supported `.ady` file, Room EQ Wizard (REW) with its API server enabled, Node.js LTS, and a local browser. See the [Installation Guide](INSTALL.md) for setup details, including the REW settings PACE needs.
 
 ## Documentation
 
@@ -76,6 +68,6 @@ Redistribution, resale, modification, reverse engineering, and derivative works 
 
 ## Support
 
-Use GitHub Issues in the public PACE repository for bug reports, questions, and feature requests.
+Use GitHub Issues on this repository for bug reports, questions, and feature requests.
 
 Keep your original ADY files and generated outputs backed up before making AVR changes.
