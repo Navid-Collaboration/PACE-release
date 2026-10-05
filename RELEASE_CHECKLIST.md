@@ -11,8 +11,11 @@ This checklist publishes binaries and documentation from the private source repo
   - `npm run validate`
   - `npm run native:check`
   - `npm run build:all:zip`
-  - packaged application validation
+  - lightweight packaged smoke: packaged launch, ADY load, simulated REW import, and readiness/preflight
+  - trusted REW lifecycle replay, when available: full packaged calibration, XO/output behavior, and Final ADY comparison
+  - live REW validation: real REW execution and behavior for named configurations
   - `npm run release:prepare -- --require-zips --require-release-match`
+- Record these three validation results separately. An unavailable trusted replay is a validation gap, not a failed lightweight smoke or evidence of a product defect.
 - Confirm release identity:
   - PACE version
   - packaged application version
@@ -78,4 +81,5 @@ Record:
 - SHA256 checksums
 - Public asset hash verification result
 - Validation results from private source repository
+- Separate lightweight packaged smoke, trusted replay, and live REW results
 - Confirmation that no source code was published
