@@ -19,4 +19,4 @@ Validated SR8015 and X3600H calibration workflows.
 - `PACE-Windows.zip`
 - `PACE-Linux.zip`
 
-Each ZIP has a matching `.sha256` checksum file. The same checksums are recorded in `releases/v1.1/SHA256SUMS.txt`.
+The authoritative SHA-256 checksums for these ZIPs are in [`releases/v1.1/SHA256SUMS.txt`](https://github.com/Navid-Collaboration/PACE/blob/main/releases/v1.1/SHA256SUMS.txt).

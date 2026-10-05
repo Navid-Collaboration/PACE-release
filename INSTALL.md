@@ -26,7 +26,7 @@ Download the `PACE-<platform>.zip` file. The "Source code" archives that GitHub 
 
 ### Verify the Download (Optional)
 
-Each ZIP has a matching `.sha256` file on the release page. The same checksums are recorded in this repository under `releases/<version>/SHA256SUMS.txt`.
+The authoritative SHA-256 checksums for the v1.1 ZIPs are recorded in [`releases/v1.1/SHA256SUMS.txt`](releases/v1.1/SHA256SUMS.txt). Run the command for your operating system on the downloaded ZIP:
 
 macOS:
 
@@ -37,7 +37,7 @@ shasum -a 256 PACE-macOS.zip
 Linux:
 
 ```bash
-sha256sum PACE-Linux.zip
+shasum -a 256 PACE-Linux.zip
 ```
 
 Windows (Command Prompt or PowerShell):
@@ -46,7 +46,7 @@ Windows (Command Prompt or PowerShell):
 certutil -hashfile PACE-Windows.zip SHA256
 ```
 
-Compare the printed value with the published checksum. If they differ, download the ZIP again.
+Compare the printed value with the entry for that ZIP in `SHA256SUMS.txt`. If they differ, download the ZIP again.
 
 ## REW Setup
 
