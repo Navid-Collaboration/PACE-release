@@ -15,27 +15,9 @@
 
 ### Validation and Packaging
 
-- Validated SR8015 and X3600H calibration/ADY workflows and a mixed locked/unlocked Custom XO run.
-- Rebuilt macOS, Windows, and Linux ZIP packages with packaged-runtime checks.
+- Tested with SR8015 and X3600H receivers, including a run that mixes locked and unlocked Custom XO groups.
+- Rebuilt macOS, Windows, and Linux ZIP packages.
 
 ## PACE v1.0
 
-### Highlights
-
-- First public release of PACE.
-- Provides a guided ADY-to-REW calibration workflow for Denon and Marantz AVRs.
-- Includes advanced calibration controls, post-calibration reporting, and XO Override tools.
-
-### Calibration Workflow
-
-- Maintains the guided ADY-to-REW workflow.
-- Preserves final ADY generation, calibration reporting, REW workspace export, and XO Override workflow.
-
-### Packaging
-
-- Provides rebuilt macOS, Windows, and Linux ZIP packages.
-- Includes validation for packaged application startup and run-stage UI behavior.
-
-### Distribution
-
-- Distributed as proprietary binary packages with public documentation and checksums.
+Initial release. Superseded by v1.1.
