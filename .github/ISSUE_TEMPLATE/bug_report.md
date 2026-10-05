@@ -20,4 +20,4 @@ labels: bug
 
 **Steps to reproduce:**
 
-Please do not attach ADY files, REW workspaces (`.mdat`), or full run logs here. If they are needed, a maintainer will ask you to share them privately.
+Do not attach or paste ADY files, MDAT files, logs, or other calibration artifacts in a public issue. A maintainer will provide private sharing instructions if additional diagnostic material is needed.
