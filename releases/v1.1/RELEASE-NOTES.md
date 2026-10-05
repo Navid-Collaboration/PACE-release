@@ -11,7 +11,7 @@ PACE v1.1 improves calibration reliability and final ADY compatibility across su
 
 ## Validation
 
-The SR8015 and X3600H calibration and final ADY workflows, along with a mixed locked/unlocked Custom XO run, were validated with live REW. The lightweight macOS packaged smoke passed launch, ADY load, simulated REW import, and readiness/preflight. A full packaged lifecycle replay for this release has not been established; this is a validation gap, not an observed product failure. All three packages passed runtime parsing, ZIP integrity, and independence checks; macOS and Linux launcher preflights passed on macOS.
+Validated SR8015 and X3600H calibration workflows.
 
 ## Downloads
 

@@ -1,36 +1,10 @@
 # PACE FAQ
 
-## Node.js Is Missing
+## Installation and Launch Problems
 
-PACE requires Node.js LTS before launch.
+For Node.js, REW API, browser, terminal, and macOS security problems, see [Common Installation Problems](INSTALL.md#common-installation-problems).
 
-Install Node.js LTS from https://nodejs.org/, then run the PACE launcher again.
-
-## REW API Is Not Working
-
-Open REW and enable the REW API server before launching PACE.
-
-If PACE still cannot connect, restart REW, confirm the API server is enabled, then relaunch PACE.
-
-## Browser Did Not Open
-
-Open the URL shown in the terminal manually. By default, PACE uses:
-
-```text
-http://127.0.0.1:8765/app/index.html?fetchMode=proxy
-```
-
-## I Closed the Terminal
-
-Closing the terminal or console window stops PACE.
-
-Run the launcher again and keep the terminal or console window open while using PACE.
-
-## REW Hit a Measurement Limit
-
-Before using PACE, open **REW Preferences > View** and set **Maximum measurements** to `1000`.
-
-PACE can create many measurements during calibration and analysis, so this setting helps REW retain large sessions.
+For the REW measurement limit, see [REW Setup](INSTALL.md#rew-setup).
 
 ## PACE Says the ADY Is Wrong
 
