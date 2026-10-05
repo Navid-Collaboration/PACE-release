@@ -11,7 +11,7 @@ PACE v1.1 improves calibration reliability and final ADY compatibility across su
 
 ## Validation
 
-Tested with SR8015 and X3600H receivers.
+Validated SR8015 and X3600H calibration workflows.
 
 ## Downloads
 
