@@ -37,7 +37,7 @@ shasum -a 256 PACE-macOS.zip
 Linux:
 
 ```bash
-shasum -a 256 PACE-Linux.zip
+sha256sum PACE-Linux.zip
 ```
 
 Windows (Command Prompt or PowerShell):
