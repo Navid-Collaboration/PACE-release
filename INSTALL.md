@@ -22,7 +22,31 @@ Download the correct ZIP package from the latest GitHub Release:
 - Windows: `PACE-Windows.zip`
 - Linux: `PACE-Linux.zip`
 
-Checksums are provided in the repository for release verification.
+Download the `PACE-<platform>.zip` file. The "Source code" archives that GitHub adds to every release contain only this documentation, not the application.
+
+### Verify the Download (Optional)
+
+Each ZIP has a matching `.sha256` file on the release page. The same checksums are recorded in this repository under `releases/<version>/SHA256SUMS.txt`.
+
+macOS:
+
+```bash
+shasum -a 256 PACE-macOS.zip
+```
+
+Linux:
+
+```bash
+sha256sum PACE-Linux.zip
+```
+
+Windows (Command Prompt or PowerShell):
+
+```text
+certutil -hashfile PACE-Windows.zip SHA256
+```
+
+Compare the printed value with the published checksum. If they differ, download the ZIP again.
 
 ## REW Setup
 
