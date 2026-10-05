@@ -15,7 +15,7 @@
 
 ### Validation and Packaging
 
-- Tested with SR8015 and X3600H receivers, including a run that mixes locked and unlocked Custom XO groups.
+- Validated SR8015 and X3600H calibration workflows, including a run that mixes locked and unlocked Custom XO groups.
 - Rebuilt macOS, Windows, and Linux ZIP packages.
 
 ## PACE v1.0
