@@ -26,7 +26,7 @@ Download the `PACE-<platform>.zip` file. The "Source code" archives that GitHub 
 
 ### Verify the Download (Optional)
 
-The authoritative SHA-256 checksums for the v1.1 ZIPs are recorded in [`releases/v1.1/SHA256SUMS.txt`](releases/v1.1/SHA256SUMS.txt). Run the command for your operating system on the downloaded ZIP:
+The authoritative SHA-256 checksums for the v1.1.1 ZIPs are recorded in [`releases/v1.1.1/SHA256SUMS.txt`](releases/v1.1.1/SHA256SUMS.txt). Run the command for your operating system on the downloaded ZIP:
 
 macOS:
 

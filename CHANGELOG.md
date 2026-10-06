@@ -1,5 +1,16 @@
 # Changelog
 
+## PACE v1.1.1
+
+### Crossover Reports
+
+- Corrected on-screen and downloadable explanations of crossover selections. Candidate scores are now identified as recorded average summed SPL, with the best prior score and each candidate's evaluation band shown accurately.
+- Clarified that an equal score leaves the earlier candidate selected and that score margins across different evaluation bands are not direct like-for-like comparisons.
+- Show Custom XO selections as user overrides, without automatic-selection rationale.
+- Removed outdated Response Error, threshold-tightening, and Selection Confidence wording from crossover explanations.
+
+Calibration calculations and selected crossovers are unchanged.
+
 ## PACE v1.1
 
 ### Calibration and ADY Output
