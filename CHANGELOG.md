@@ -1,5 +1,9 @@
 # Changelog
 
+## PACE v1.1.2
+
+- Fixed XO Override export after calibration. Calibration calculations and normal Final ADY output are unchanged.
+
 ## PACE v1.1.1
 
 ### Crossover Reports
