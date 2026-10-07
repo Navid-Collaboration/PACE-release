@@ -1,5 +1,9 @@
 # Changelog
 
+## PACE v1.1.3
+
+- Improved package integrity and release hardening. Calibration behavior and output are unchanged from v1.1.2.
+
 ## PACE v1.1.2
 
 - Fixed XO Override export after calibration. Calibration calculations and normal Final ADY output are unchanged.
