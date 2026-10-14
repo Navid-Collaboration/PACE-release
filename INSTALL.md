@@ -7,8 +7,8 @@ This guide covers everything needed to install and launch PACE for the first tim
 Before launching PACE, make sure you have:
 
 - A supported Denon or Marantz AVR.
-- The Audyssey MultEQ Editor app or compatible MultEQ app, used to export your `.ady` file and to load the final ADY into your AVR.
-- A supported calibration file (`.ady`) exported from the Audyssey MultEQ Editor app or compatible MultEQ app.
+- The Audyssey MultEQ Editor app, used to export your `.ady` file and to load the final ADY into your AVR.
+- A supported calibration file (`.ady`) exported from the Audyssey MultEQ Editor app.
 - The latest stable Room EQ Wizard (REW) installed.
 - The REW API server enabled before launching PACE.
 - A local browser.

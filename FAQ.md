@@ -10,7 +10,7 @@ For the REW measurement limit, see [REW Setup](INSTALL.md#rew-setup).
 
 PACE validates loaded ADY files against the current setup and saved configuration.
 
-If PACE warns that the ADY does not match, confirm that you loaded the intended file exported from the Audyssey MultEQ Editor app or compatible MultEQ app.
+If PACE warns that the ADY does not match, confirm that you loaded the intended file exported from the Audyssey MultEQ Editor app.
 
 ## PACE Shows the Wrong Speaker Layout
 

@@ -32,7 +32,7 @@ PACE opens in your browser at a local address.
 
 ## 2. Load ADY
 
-Load a supported `.ady` file exported from the Audyssey MultEQ Editor app or compatible MultEQ app.
+Load a supported `.ady` file exported from the Audyssey MultEQ Editor app.
 
 PACE reads the file, detects the speaker layout, and prepares the calibration workflow.
 
@@ -68,7 +68,7 @@ Keep the original ADY and generated ADY backed up before applying any file to yo
 
 ## 8. Load the ADY into Your AVR
 
-PACE does not connect to your AVR. Open the Final ADY in the Audyssey MultEQ Editor app (or compatible MultEQ app) and transfer it to your AVR from there.
+PACE does not connect to your AVR. Open the Final ADY in the Audyssey MultEQ Editor app and transfer it to your AVR from there.
 
 If you generate an Override ADY later, load it the same way.
 
