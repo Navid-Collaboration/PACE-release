@@ -9,7 +9,7 @@ Import an Audyssey-generated `.ady` file, prepare REW measurements, select user-
 ## Key Features
 
 ### Guided Workflow
-- Import and validate Audyssey `.ady` projects
+- Import and validate Audyssey `.ady` files
 - Automatic speaker layout detection
 - Calibration readiness checks
 - Recent ADY recall and reusable calibration setups
