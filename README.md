@@ -1,8 +1,8 @@
 # PACE
 
-PACE is a guided room calibration application for Denon and Marantz AVRs that brings Audyssey, REW, and advanced calibration features together in a single workflow. It's built for enthusiasts who want a repeatable, REW-assisted Audyssey process with fine-grained calibration control.
+PACE is a guided room calibration application for Denon and Marantz AVRs that brings Audyssey, REW, and advanced calibration features together in a single workflow. It's built for enthusiasts who want a repeatable, REW-assisted calibration process with fine-grained control.
 
-Import an Audyssey `.ady` project, prepare REW measurements, refine the calibration, and generate a ready-to-load ADY—all without juggling multiple tools.
+Import an Audyssey-generated `.ady` file, prepare REW measurements, select user-defined options, refine the calibration, and generate a ready-to-load ADY—all without juggling multiple tools.
 
 **[Download the latest release](https://github.com/Navid-Collaboration/PACE/releases/latest)** · macOS · Windows · Linux
 
