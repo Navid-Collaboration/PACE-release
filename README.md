@@ -1,37 +1,31 @@
 # PACE
 
-PACE is a cross-platform room calibration application for Denon and Marantz AVRs, providing an integrated ADY-to-REW workflow, advanced calibration controls, and post-calibration analysis tools.
+PACE is a guided room calibration application for Denon and Marantz AVRs that brings Audyssey, REW, and advanced calibration features together in a single workflow. It's built for enthusiasts who want a repeatable, REW-assisted Audyssey process with fine-grained calibration control.
 
-PACE helps home theater users move from an Audyssey calibration file to a reviewed, generated ADY output with a guided workflow, REW integration, reusable configuration files, and post-calibration review tools.
+Import an Audyssey `.ady` project, prepare REW measurements, refine the calibration, and generate a ready-to-load ADY—all without juggling multiple tools.
+
+**[Download the latest release](https://github.com/Navid-Collaboration/PACE/releases/latest)** · macOS · Windows · Linux
 
 ## Key Features
 
-- Guided workflow for `.ady` files exported from the Audyssey MultEQ Editor app or compatible MultEQ app.
-- REW integration for measurement preparation, calibration, and workspace export.
-- Automatic speaker layout detection and calibration readiness checks.
-- Recent ADY recall and local ADY caching for faster repeat sessions.
-- Save and reload calibration setups using `.pace-config.json`.
-- Per-speaker-group target curves, PEQ management, and crossover controls.
-- Pre-calibration crossover overrides.
-- Post-calibration XO Override for crossover changes without rerunning a full calibration.
-- Final ADY and Override ADY downloads.
-- Calibration reports, logs, generated artifacts, and REW `.mdat` workspace export.
+### Guided Workflow
+- Import and validate Audyssey `.ady` projects
+- Automatic speaker layout detection
+- Calibration readiness checks
+- Recent ADY recall and reusable calibration setups
 
-## Supported Platforms
+### Calibration Controls
+- Target curve and PEQ management
+- Pre-calibration crossover overrides
+- Post-calibration XO Override
 
-PACE is distributed as ZIP packages for:
+### REW Integration
+- Measurement preparation
+- REW workspace export
 
-- macOS
-- Windows
-- Linux
-
-Available downloads:
-
-- `PACE-macOS.zip`
-- `PACE-Windows.zip`
-- `PACE-Linux.zip`
-
-**[Download the latest release](https://github.com/Navid-Collaboration/PACE/releases/latest)**
+### Outputs
+- Final ADY and XO Override ADY files
+- Calibration reports and logs
 
 ## Before You Start
 
