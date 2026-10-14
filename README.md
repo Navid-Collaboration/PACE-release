@@ -29,7 +29,14 @@ Import an Audyssey `.ady` project, prepare REW measurements, refine the calibrat
 
 ## Before You Start
 
-You need a supported Denon or Marantz AVR, a supported `.ady` file, Room EQ Wizard (REW) with its API server enabled, Node.js LTS, and a local browser. See the [Installation Guide](INSTALL.md) for setup details, including the REW settings PACE needs.
+You need:
+
+- A supported Denon or Marantz AVR
+- The Audyssey MultEQ Editor app (or compatible MultEQ app) to export your `.ady` file and load the final ADY into the AVR
+- Room EQ Wizard (REW) with its API server enabled
+- Node.js LTS and a local browser
+
+See the [Installation Guide](INSTALL.md) for setup details, including the REW settings PACE needs.
 
 ## Documentation
 

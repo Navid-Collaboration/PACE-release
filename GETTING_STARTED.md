@@ -19,6 +19,8 @@ Run calibration
 ->
 Download Final ADY
 ->
+Load the ADY into your AVR with the MultEQ app
+->
 Optional: review report, export REW workspace, apply Post-calibration XO Override, download Override ADY
 ```
 
@@ -63,6 +65,12 @@ The live status and log show progress during long-running stages.
 When calibration completes, download the Final ADY and review the completed-run screen.
 
 Keep the original ADY and generated ADY backed up before applying any file to your AVR.
+
+## 8. Load the ADY into Your AVR
+
+PACE does not connect to your AVR. Open the Final ADY in the Audyssey MultEQ Editor app (or compatible MultEQ app) and transfer it to your AVR from there.
+
+If you generate an Override ADY later, load it the same way.
 
 ## Optional Post-Calibration Tools
 
