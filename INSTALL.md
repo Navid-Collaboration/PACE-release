@@ -70,7 +70,7 @@ PACE can create many measurements during calibration and analysis. Increasing th
 5. Double-click `PACE.app`. PACE opens in your browser; no Terminal window needs to stay open.
 6. If macOS blocks the unsigned app, click **Done**, then open **System Settings > Privacy & Security**. Choose **Open Anyway** for `PACE.app`, confirm the prompt, and open the app again.
 
-When upgrading from an earlier version, use **Exit PACE** in the browser to close the old session before opening the new app.
+If an older version of PACE is running, use **Exit PACE** in the browser to close it before opening the new app.
 
 `launch-pace.command` is available in the same folder for diagnostics. It opens a Terminal window that must remain open while you use that launcher.
 
