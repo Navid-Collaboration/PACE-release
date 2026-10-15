@@ -27,7 +27,7 @@ Download the `PACE-<platform>.zip` file. The "Source code" archives that GitHub 
 
 ### Verify the Download (Optional)
 
-The authoritative SHA-256 checksums for the v1.1.4 ZIPs are recorded in [`releases/v1.1.4/SHA256SUMS.txt`](releases/v1.1.4/SHA256SUMS.txt). Run the command for your operating system on the downloaded ZIP:
+The authoritative SHA-256 checksums for the v1.1.5 ZIPs are recorded in [`releases/v1.1.5/SHA256SUMS.txt`](releases/v1.1.5/SHA256SUMS.txt). Run the command for your operating system on the downloaded ZIP:
 
 macOS:
 
@@ -65,14 +65,12 @@ PACE can create many measurements during calibration and analysis. Increasing th
 
 1. Install Node.js LTS from https://nodejs.org/.
 2. Download `PACE-macOS.zip`.
-3. Unzip the file.
+3. Unzip the file in Finder.
 4. Open the extracted `PACE-macOS` folder.
-5. Run `launch-pace.command`.
-6. If macOS blocks the launcher:
-   - Open **System Settings > Privacy & Security**.
-   - Choose **Open Anyway** for `launch-pace.command`.
-   - Relaunch PACE.
-7. Open the URL shown in the terminal.
+5. Double-click `PACE.app`. PACE opens in your browser; no Terminal window needs to stay open.
+6. If macOS blocks the unsigned app, click **Done**, then open **System Settings > Privacy & Security**. Choose **Open Anyway** for `PACE.app`, confirm the prompt, and open the app again.
+
+`launch-pace.command` is available in the same folder for diagnostics. It opens a Terminal window that must remain open while you use that launcher.
 
 ## Windows Installation
 
@@ -105,19 +103,19 @@ chmod +x launch-pace.sh
 
 ## Launching PACE
 
-PACE runs locally. When you start the launcher, it starts the local PACE process and prints a browser URL.
+PACE runs locally and opens in your browser. On macOS, start `PACE.app` for normal use; its helper runs without a visible Terminal window. Use **Exit PACE** in the browser when finished.
 
-Keep the terminal or console window open while PACE is active. Closing it stops PACE.
+The Windows, Linux, and macOS diagnostic command launchers use a terminal or console window. Keep that window open while PACE is active; closing it stops that launcher.
 
 ## Common Installation Problems
 
 ### Node.js Is Missing
 
-Install Node.js LTS from https://nodejs.org/, then run the launcher again.
+Install Node.js LTS from https://nodejs.org/, then open PACE again.
 
 ### Browser Does Not Open
 
-Open the URL shown in the terminal manually. By default, PACE uses:
+Open this local address manually:
 
 ```text
 http://127.0.0.1:8765/app/index.html?fetchMode=proxy
@@ -125,13 +123,15 @@ http://127.0.0.1:8765/app/index.html?fetchMode=proxy
 
 ### macOS Security Prompt
 
-macOS may block `launch-pace.command` the first time you run it.
+macOS may block the unsigned `PACE.app` after download. Follow the **Open Anyway** steps under macOS Installation.
 
-If that happens, open **System Settings > Privacy & Security**, choose **Open Anyway**, then relaunch PACE.
+If **Open Anyway** fails and macOS still blocks a PACE ZIP you trust as an unidentified developer, open Terminal, type `xattr -dr com.apple.quarantine`, press Space once, drag `PACE.app` from the unzipped folder into Terminal, and press Return. Then open `PACE.app` again. This removes the download quarantine flag only from that app. If macOS identifies the app as malware, stop and contact the distributor.
+
+If the app does not start, check `~/Library/Logs/PACE/pace-launcher.log`. You can also run `launch-pace.command` to see startup errors in Terminal.
 
 ### Terminal Was Closed
 
-Launch PACE again. The terminal or console window must stay open while PACE is running.
+If you used a command launcher, launch PACE again and keep its terminal or console window open. Normal use of `PACE.app` on macOS does not require a Terminal window.
 
 ### REW API Unavailable
 
