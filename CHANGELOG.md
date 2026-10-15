@@ -1,5 +1,9 @@
 # Changelog
 
+## PACE v1.1.6
+
+- Fixed a misleading macOS startup error when reopening v1.1.6 while a v1.1.6 session is already running. Calibration behavior and ADY output are unchanged.
+
 ## PACE v1.1.5
 
 - Added a macOS app launcher that opens PACE without a persistent Terminal window, plus clearer first-run instructions for the unsigned app.
