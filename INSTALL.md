@@ -27,7 +27,7 @@ Download the `PACE-<platform>.zip` file. The "Source code" archives that GitHub 
 
 ### Verify the Download (Optional)
 
-The authoritative SHA-256 checksums for the v1.1.6 ZIPs are recorded in [`releases/v1.1.6/SHA256SUMS.txt`](releases/v1.1.6/SHA256SUMS.txt). Run the command for your operating system on the downloaded ZIP:
+The authoritative SHA-256 checksums for the v1.1.7 ZIPs are recorded in [`releases/v1.1.7/SHA256SUMS.txt`](releases/v1.1.7/SHA256SUMS.txt). Run the command for your operating system on the downloaded ZIP:
 
 macOS:
 
@@ -70,7 +70,7 @@ PACE can create many measurements during calibration and analysis. Increasing th
 5. Double-click `PACE.app`. PACE opens in your browser; no Terminal window needs to stay open.
 6. If macOS blocks the unsigned app, click **Done**, then open **System Settings > Privacy & Security**. Choose **Open Anyway** for `PACE.app`, confirm the prompt, and open the app again.
 
-If an older version of PACE is running, use **Exit PACE** in the browser to close it before opening the new app.
+When upgrading, finish any active calibration first. If an older version of PACE is running, opening the new app closes the older session. You can also use **Exit PACE** in the browser before opening the new app.
 
 `launch-pace.command` is available in the same folder for diagnostics. It opens a Terminal window that must remain open while you use that launcher.
 
