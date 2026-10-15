@@ -1,5 +1,9 @@
 # Changelog
 
+## PACE v1.1.7
+
+- Fixed a misleading macOS startup error when opening a new PACE app while an older PACE session is running. The new app closes the previous session cleanly before opening. Calibration behavior and ADY output are unchanged.
+
 ## PACE v1.1.6
 
 - Fixed a misleading macOS startup error when reopening v1.1.6 while a v1.1.6 session is already running. Calibration behavior and ADY output are unchanged.
