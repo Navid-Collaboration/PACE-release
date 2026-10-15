@@ -1,5 +1,14 @@
 # Changelog
 
+## PACE v1.1.5
+
+- Added a macOS app launcher that opens PACE without a persistent Terminal window, plus clearer first-run instructions for the unsigned app.
+- Improved PEQ import and editing. All Speakers and individual speaker filters are exclusive; mixed imports ask which set to keep. Subwoofer filters remain independent.
+- Allowed configuration changes after measurement import, with a revised run using the updated settings.
+- Added a descriptive final ADY filename option and clarified where to download the complete calibration package and report.
+- Improved layout in the speaker customization and completion views, including live-log readability at narrow widths.
+- Added an import-source label and prominent receiver trim-limit notices. The report now shows individual subwoofer values.
+
 ## PACE v1.1.4
 
 - Improved XO optimizer reporting with clearer score terminology and crossover decision explanations. Displayed scores are rounded for readability; selection still uses full precision. Calibration behavior and ADY output are unchanged.
