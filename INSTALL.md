@@ -27,7 +27,7 @@ Download the `PACE-<platform>.zip` file. The "Source code" archives that GitHub 
 
 ### Verify the Download (Optional)
 
-The authoritative SHA-256 checksums for the v1.1.7 ZIPs are recorded in [`releases/v1.1.7/SHA256SUMS.txt`](releases/v1.1.7/SHA256SUMS.txt). Run the command for your operating system on the downloaded ZIP:
+The authoritative SHA-256 checksums for the v1.1.8 ZIPs are recorded in [`releases/v1.1.8/SHA256SUMS.txt`](releases/v1.1.8/SHA256SUMS.txt). Run the command for your operating system on the downloaded ZIP:
 
 macOS:
 
@@ -55,9 +55,10 @@ Before launching PACE:
 
 1. Open REW.
 2. Enable the REW API server.
-3. Open **Preferences > View**.
-4. Set **Maximum measurements** to `1000`.
-5. Keep REW open while PACE is running.
+3. Load the desired target (house) curve in REW's **EQ** tab.
+4. Open **Preferences > View**.
+5. Set **Maximum measurements** to `1000`.
+6. Keep REW open while PACE is running.
 
 PACE can create many measurements during calibration and analysis. Increasing this limit allows REW to retain large calibration sessions and prevents measurement limits from interrupting PACE workflows.
 
@@ -80,8 +81,9 @@ When upgrading, finish any active calibration first. If an older version of PACE
 2. Download `PACE-Windows.zip`.
 3. Unzip the file.
 4. Open the extracted `PACE-Windows` folder.
-5. Run `launch-pace.cmd`.
-6. Open the URL shown in the terminal.
+5. Open REW and enable its API server.
+6. Load the desired target (house) curve in REW's **EQ** tab.
+7. Double-click `launch-pace.cmd`. PACE opens in your browser and the startup window closes when it is ready.
 
 ## Linux Installation
 
@@ -107,7 +109,7 @@ chmod +x launch-pace.sh
 
 PACE runs locally and opens in your browser. On macOS, start `PACE.app` for normal use; its helper runs without a visible Terminal window. Use **Exit PACE** in the browser when finished.
 
-The Windows, Linux, and macOS diagnostic command launchers use a terminal or console window. Keep that window open while PACE is active; closing it stops that launcher.
+The Windows launcher closes its startup window after PACE opens. Use **Exit PACE** in the browser when finished. Keep the Linux and macOS diagnostic command-launcher windows open while PACE is active.
 
 ## Common Installation Problems
 
@@ -133,7 +135,7 @@ If the app does not start, check `~/Library/Logs/PACE/pace-launcher.log`. You ca
 
 ### Terminal Was Closed
 
-If you used a command launcher, launch PACE again and keep its terminal or console window open. Normal use of `PACE.app` on macOS does not require a Terminal window.
+If you used the Linux or macOS diagnostic command launcher, launch PACE again and keep its terminal window open. Normal use of `PACE.app` on macOS or `launch-pace.cmd` on Windows does not require a persistent terminal window.
 
 ### REW API Unavailable
 
