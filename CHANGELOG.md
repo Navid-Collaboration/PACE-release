@@ -1,5 +1,11 @@
 # Changelog
 
+## PACE v1.1.9
+
+- Clarified the run log for two-subwoofer systems: it now distinguishes the combined calibration channel from the physical subwoofer levels written to the receiver.
+- Focused the subwoofer PEQ preview on 0–250 Hz, with a clearer enlarged view and a note when active filters above 250 Hz are outside the graph.
+- Calibration calculations and ADY output are unchanged from v1.1.8.
+
 ## PACE v1.1.8
 
 - Refined subwoofer level and timing decisions around the main listening position, including directional bass alignment and crossover selection.
