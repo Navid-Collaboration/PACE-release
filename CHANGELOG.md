@@ -1,5 +1,14 @@
 # Changelog
 
+## PACE v1.1.8
+
+- Refined subwoofer level and timing decisions around the main listening position, including directional bass alignment and crossover selection.
+- Clarified receiver trim-limit notices for combined and individual subwoofer levels in the completion screen, run log, and report.
+- Renamed the Run controls to distinguish reviewing the setup from starting calibration.
+- Prompts for a fresh REW import from the selected ADY when revising a completed run.
+- Closed the Windows launcher console after startup and clarified REW setup order, including target-curve selection.
+- Corrected final ADY and post-calibration XO Override output in affected configurations.
+
 ## PACE v1.1.7
 
 - Fixed a misleading macOS startup error when opening a new PACE app while an older PACE session is running. The new app closes the previous session cleanly before opening. Calibration behavior and ADY output are unchanged.

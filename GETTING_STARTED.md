@@ -26,7 +26,7 @@ Optional: review report, export REW workspace, apply Post-calibration XO Overrid
 
 ## 1. Launch PACE
 
-Start PACE using the launcher for your platform. Keep the terminal or console window open while PACE is running.
+Start PACE using the launcher for your platform. The macOS app and Windows launcher do not need a persistent Terminal or console window. Keep a Linux or macOS diagnostic command-launcher window open while using that launcher.
 
 PACE opens in your browser at a local address.
 
@@ -56,9 +56,11 @@ This step helps prevent using the wrong ADY, wrong speaker layout, missing measu
 
 ## 6. Run Calibration
 
-Start calibration when PACE reports that the setup is ready.
+When PACE reports that the setup is ready, select **Review & Start…**. Check the pre-flight review, then select **Start Calibration** to begin.
 
 The live status and log show progress during long-running stages.
+
+If you choose **Revise and rerun** after a completed run, PACE returns to REW Import and explains that the source measurements need to be reloaded. Select **Prepare and import REW measurements** to import them from the selected ADY before starting again.
 
 ## 7. Download Final ADY
 
