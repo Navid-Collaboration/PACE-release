@@ -27,7 +27,7 @@ Download the `PACE-<platform>.zip` file. The "Source code" archives that GitHub 
 
 ### Verify the Download (Optional)
 
-The authoritative SHA-256 checksums for the v1.1.9 ZIPs are recorded in [`releases/v1.1.9/SHA256SUMS.txt`](releases/v1.1.9/SHA256SUMS.txt). Run the command for your operating system on the downloaded ZIP:
+The authoritative SHA-256 checksums for the v1.1.10 ZIPs are recorded in [`releases/v1.1.10/SHA256SUMS.txt`](releases/v1.1.10/SHA256SUMS.txt). Run the command for your operating system on the downloaded ZIP:
 
 macOS:
 
@@ -85,6 +85,8 @@ When upgrading, finish any active calibration first. If an older version of PACE
 6. Load the desired target (house) curve in REW's **EQ** tab.
 7. Double-click `launch-pace.cmd`. PACE opens in your browser and the startup window closes when it is ready.
 
+Closing the browser tab leaves PACE running. Use **Exit PACE** to shut it down before moving or deleting the extracted folder.
+
 ## Linux Installation
 
 1. Install Node.js LTS from https://nodejs.org/.
@@ -109,7 +111,7 @@ chmod +x launch-pace.sh
 
 PACE runs locally and opens in your browser. On macOS, start `PACE.app` for normal use; its helper runs without a visible Terminal window. Use **Exit PACE** in the browser when finished.
 
-The Windows launcher closes its startup window after PACE opens. Use **Exit PACE** in the browser when finished. Keep the Linux and macOS diagnostic command-launcher windows open while PACE is active.
+The Windows launcher closes its startup window after PACE opens. Closing the browser tab leaves PACE running; use **Exit PACE** to shut it down before moving or deleting its folder. Keep the Linux and macOS diagnostic command-launcher windows open while PACE is active.
 
 ## Common Installation Problems
 

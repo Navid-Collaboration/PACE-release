@@ -1,5 +1,13 @@
 # Changelog
 
+## PACE v1.1.10
+
+- Refined crossover selection: PACE can consider lower crossovers where the subwoofer range permits and favors the lower option when a higher crossover improves the score only slightly.
+- Updated directional subwoofer alignment to use the available subwoofer bandwidth.
+- Clarified crossover decision explanations and the score threshold shown for each candidate.
+- Added a Windows reminder that closing the browser tab leaves PACE running; use **Exit PACE** before moving or deleting its folder.
+- Corrected the macOS first-run instruction to use the **Exit PACE** button label.
+
 ## PACE v1.1.9
 
 - Clarified the run log for two-subwoofer systems: it now distinguishes the combined calibration channel from the physical subwoofer levels written to the receiver.
