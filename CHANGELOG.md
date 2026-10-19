@@ -1,5 +1,11 @@
 # Changelog
 
+## PACE v1.1.11
+
+- Refined subwoofer timing and crossover selection. Crossovers and subwoofer delays may differ from v1.1.10 on the same measurements.
+- Used finer smoothing when evaluating measured levels and alignment.
+- Made **Load Configuration File** easier to find with the same gold styling as the PEQ controls once an ADY is loaded.
+
 ## PACE v1.1.10
 
 - Refined crossover selection: PACE can consider lower crossovers where the subwoofer range permits and favors the lower option when a higher crossover improves the score only slightly.
