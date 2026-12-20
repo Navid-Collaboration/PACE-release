@@ -81,6 +81,8 @@ This Agreement terminates automatically if you violate its terms. Upon terminati
 
 The Software may interact with third-party applications or platforms, including REW and AVR calibration ecosystems. Those products are governed by their own terms. This Agreement does not grant rights in third-party software or services.
 
+The Software includes Node.js, which is licensed separately under the MIT License and other open-source licenses listed in its license file (https://github.com/nodejs/node/blob/main/LICENSE). Those licenses, not this Agreement, govern Node.js.
+
 ## 12. Third-Party Trademarks
 
 Denon, Marantz, Audyssey, MultEQ, and Room EQ Wizard (REW) are trademarks of their respective owners.

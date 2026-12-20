@@ -4,7 +4,7 @@ PACE is a guided room calibration application for Denon and Marantz AVRs that br
 
 Import an Audyssey-generated `.ady` file, prepare REW measurements, select user-defined options, refine the calibration, and generate a ready-to-load ADY—all without juggling multiple tools.
 
-**[Download the latest release](https://github.com/Navid-Collaboration/PACE/releases/latest)** · macOS · Windows · Linux
+**[Download the latest release](https://github.com/Navid-Collaboration/PACE/releases/latest)**: one file for macOS (Apple silicon or Intel), Windows, or Linux. Nothing else to install: double-click it and PACE opens in your browser.
 
 ## Key Features
 
@@ -33,7 +33,7 @@ You need:
 - A supported Denon or Marantz AVR
 - The Audyssey MultEQ Editor app to export your `.ady` file and load the final ADY into the AVR
 - Room EQ Wizard (REW) with its API server enabled
-- Node.js LTS and a local browser
+- A local browser
 
 See the [Installation Guide](INSTALL.md) for setup details, including the REW settings PACE needs.
 

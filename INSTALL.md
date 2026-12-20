@@ -12,42 +12,47 @@ Before launching PACE, make sure you have:
 - The latest stable Room EQ Wizard (REW) installed.
 - The REW API server enabled before launching PACE.
 - A local browser.
-- Node.js LTS installed from https://nodejs.org/.
-- The packaged PACE release for your operating system.
+
+Nothing else needs installing: everything PACE needs is inside its download.
 
 ## Download PACE
 
-Download the correct ZIP package from the latest GitHub Release:
+Download the file for your computer from the [latest release](https://github.com/Navid-Collaboration/PACE/releases/latest):
 
-- macOS: `PACE-macOS.zip`
-- Windows: `PACE-Windows.zip`
-- Linux: `PACE-Linux.zip`
+| Computer | Download |
+| --- | --- |
+| Mac with Apple silicon (M1 or later) | `PACE-macOS-arm64.zip` |
+| Mac with an Intel processor | `PACE-macOS-x64.zip` |
+| Windows (64-bit) | `PACE-Windows-x64.exe` |
+| Linux (64-bit) | `PACE-Linux-x64.tar.gz` |
 
-Download the `PACE-<platform>.zip` file. The "Source code" archives that GitHub adds to every release contain only this documentation, not the application.
+Not sure which Mac you have? Open the Apple menu > **About This Mac**: "Chip: Apple M…" means Apple silicon; "Processor: Intel" means Intel.
+
+The "Source code" archives that GitHub adds to every release contain only this documentation, not the application.
 
 ### Verify the Download (Optional)
 
-Each release lists the authoritative SHA-256 checksum of its ZIPs in its release notes (and in `releases/<version>/SHA256SUMS.txt` in this repository). Run the command for your operating system on the downloaded ZIP and compare:
+Next to each download the release has a `.sha256` file holding its SHA-256 checksum. Run the command for your operating system on the downloaded file and compare:
 
 macOS:
 
 ```bash
-shasum -a 256 PACE-macOS.zip
+shasum -a 256 PACE-macOS-arm64.zip
 ```
 
 Linux:
 
 ```bash
-sha256sum PACE-Linux.zip
+sha256sum PACE-Linux-x64.tar.gz
 ```
 
 Windows (Command Prompt or PowerShell):
 
 ```text
-certutil -hashfile PACE-Windows.zip SHA256
+certutil -hashfile PACE-Windows-x64.exe SHA256
 ```
 
-Compare the printed value with the entry for that ZIP in `SHA256SUMS.txt`. If they differ, download the ZIP again.
+If the printed value differs from the one in the `.sha256` file, download the file again.
 
 ## REW Setup
 
@@ -83,60 +88,45 @@ defaults write roomeqwizard.launcher NSAppSleepDisabled -bool NO
 
 ## macOS Installation
 
-1. Install Node.js LTS from https://nodejs.org/.
-2. Download `PACE-macOS.zip`.
-3. Unzip the file in Finder.
-4. Open the extracted `PACE-macOS` folder.
-5. Double-click `PACE.app`. PACE opens in your browser; no Terminal window needs to stay open.
-6. If macOS blocks the unsigned app, click **Done**, then open **System Settings > Privacy & Security**. Choose **Open Anyway** for `PACE.app`, confirm the prompt, and open the app again.
+1. Download `PACE-macOS-arm64.zip` (Apple silicon) or `PACE-macOS-x64.zip` (Intel).
+2. Unzip it in Finder, and move `PACE.app` to your Applications folder if you like.
+3. Double-click `PACE.app`. PACE opens in your browser; no Terminal window opens.
+4. If macOS blocks the app, click **Done**, then open **System Settings > Privacy & Security**. Choose **Open Anyway** for `PACE.app`, confirm the prompt, and open the app again.
 
-When upgrading, finish any active calibration first. If an older version of PACE is running, opening the new app closes the older session. You can also use **Exit PACE** in the browser before opening the new app.
-
-`launch-pace.command` is available in the same folder for diagnostics. It opens a Terminal window that must remain open while you use that launcher.
+PACE keeps its settings, logs and working files in `~/Library/Application Support/PACE`.
 
 ## Windows Installation
 
-1. Install Node.js LTS from https://nodejs.org/.
-2. Download `PACE-Windows.zip`.
-3. Unzip the file.
-4. Open the extracted `PACE-Windows` folder.
-5. Open REW and enable its API server.
-6. Load the desired target (house) curve in REW's **EQ** tab.
-7. Double-click `launch-pace.cmd`. PACE opens in your browser and the startup window closes when it is ready.
-
-Closing the browser tab leaves PACE running. Use **Exit PACE** to shut it down before moving or deleting the extracted folder.
+1. Download `PACE-Windows-x64.exe`.
+2. Move it into a folder of its own (for example `Documents\PACE`). PACE keeps its settings, logs and working files next to it.
+3. Double-click `PACE-Windows-x64.exe`. PACE opens in your browser; no console window opens.
+4. If Windows SmartScreen warns that it doesn't recognize the app, choose **More info**, then **Run anyway**.
 
 ## Linux Installation
 
-1. Install Node.js LTS from https://nodejs.org/.
-2. Download `PACE-Linux.zip`.
-3. Unzip the file.
-4. Open a terminal in the extracted `PACE-Linux` folder.
-5. Run:
+1. Download `PACE-Linux-x64.tar.gz`.
+2. Unpack it (in your file manager, or with `tar -xzf PACE-Linux-x64.tar.gz`). This gives a `PACE-Linux-x64` folder holding `PACE`.
+3. To add PACE to your applications menu, run this once in a terminal:
 
 ```bash
-./launch-pace.sh
+./PACE-Linux-x64/PACE --install-desktop
 ```
 
-If needed, make the launcher executable first:
+4. Start PACE from the applications menu, or run `./PACE-Linux-x64/PACE`. PACE opens in your browser.
 
-```bash
-chmod +x launch-pace.sh
-```
+PACE keeps its settings, logs and working files in the `PACE-Linux-x64` folder.
 
-6. Open the URL shown in the terminal.
+## Launching and Closing PACE
 
-## Launching PACE
+PACE runs locally and opens in your browser. It shuts itself down a few seconds after its last browser tab closes, or at once when you choose **Exit PACE**.
 
-PACE runs locally and opens in your browser. On macOS, start `PACE.app` for normal use; its helper runs without a visible Terminal window. Use **Exit PACE** in the browser when finished.
-
-The Windows launcher closes its startup window after PACE opens. Closing the browser tab leaves PACE running; use **Exit PACE** to shut it down before moving or deleting its folder. Keep the Linux and macOS diagnostic command-launcher windows open while PACE is active.
+Opening PACE again always starts fresh: a PACE that is still running is closed first. When upgrading, finish any active calibration, then open the new version.
 
 ## Common Installation Problems
 
-### Node.js Is Missing
+### PACE Does Not Start
 
-Install Node.js LTS from https://nodejs.org/, then open PACE again.
+If PACE cannot start, it shows a message saying why. Its log, `pace.log`, is in `~/Library/Application Support/PACE` on macOS and next to PACE on Windows and Linux. Attach it to a GitHub Issue if you need help.
 
 ### Browser Does Not Open
 
@@ -148,15 +138,13 @@ http://127.0.0.1:8765/app/index.html?fetchMode=proxy
 
 ### macOS Security Prompt
 
-macOS may block the unsigned `PACE.app` after download. Follow the **Open Anyway** steps under macOS Installation.
+macOS may block `PACE.app` after download because it is not signed with an Apple Developer ID. Follow the **Open Anyway** steps under macOS Installation.
 
-If **Open Anyway** fails and macOS still blocks a PACE ZIP you trust as an unidentified developer, open Terminal, type `xattr -dr com.apple.quarantine`, press Space once, drag `PACE.app` from the unzipped folder into Terminal, and press Return. Then open `PACE.app` again. This removes the download quarantine flag only from that app. If macOS identifies the app as malware, stop and contact the distributor.
+If **Open Anyway** fails and macOS still blocks a PACE download you trust as an unidentified developer, open Terminal, type `xattr -dr com.apple.quarantine`, press Space once, drag `PACE.app` into Terminal, and press Return. Then open `PACE.app` again. You can quit Terminal afterwards. This removes the download quarantine flag only from that app. If macOS identifies the app as malware, stop and contact the distributor.
 
-If the app does not start, check `~/Library/Logs/PACE/pace-launcher.log`. You can also run `launch-pace.command` to see startup errors in Terminal.
+### Windows SmartScreen Warning
 
-### Terminal Was Closed
-
-If you used the Linux or macOS diagnostic command launcher, launch PACE again and keep its terminal window open. Normal use of `PACE.app` on macOS or `launch-pace.cmd` on Windows does not require a persistent terminal window.
+Windows may warn about `PACE-Windows-x64.exe` because it is not signed. Choose **More info**, then **Run anyway**.
 
 ### REW API Unavailable
 

@@ -26,7 +26,7 @@ Optional: review report, export REW workspace, apply Post-calibration XO Overrid
 
 ## 1. Launch PACE
 
-Start PACE using the launcher for your platform. The macOS app and Windows launcher do not need a persistent Terminal or console window. Keep a Linux or macOS diagnostic command-launcher window open while using that launcher.
+Open PACE: double-click `PACE.app` on macOS or `PACE-Windows-x64.exe` on Windows, or start it from the applications menu on Linux. No Terminal or console window opens.
 
 PACE opens in your browser at a local address.
 

@@ -2,7 +2,7 @@
 
 ## Installation and Launch Problems
 
-For Node.js, REW API, browser, terminal, and macOS security problems, see [Common Installation Problems](INSTALL.md#common-installation-problems).
+For start-up, REW API, browser, and macOS or Windows security problems, see [Common Installation Problems](INSTALL.md#common-installation-problems).
 
 For the REW measurement limit, see [REW Setup](INSTALL.md#rew-setup).
 
@@ -24,9 +24,7 @@ Confirm that the loaded ADY came from the AVR setup you intend to calibrate. If 
 
 ## How Do I Update PACE?
 
-Download the newest ZIP package for your operating system from the GitHub Releases page.
-
-Unzip the new package and run its launcher. Keep your original ADY files and generated outputs backed up.
+Download the newest file for your computer from the [latest release](https://github.com/Navid-Collaboration/PACE/releases/latest) and open it in place of the old one: on macOS, replace `PACE.app`; on Windows and Linux, put the new file where the old one was so it keeps your settings. Keep your original ADY files and generated outputs backed up.
 
 ## Where Are Reports Stored?
 
