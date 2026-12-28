@@ -1,6 +1,6 @@
 # PACE
 
-PACE is a guided room calibration application for Denon and Marantz AVRs. It reads the `.ady` file from the Audyssey MultEQ Editor app, calibrates it on your computer, and gives you a new ADY to load back into your AVR, with control over target curves, PEQ, filtering and crossovers.
+PACE is a room calibration application for Denon and Marantz AVRs. It reads the `.ady` file from the Audyssey MultEQ Editor app, calibrates it on your computer, and gives you a new ADY to load back into your AVR, with control over target curves, PEQ, filtering and crossovers.
 
 **[Download the latest release](https://github.com/Navid-Collaboration/PACE-release/releases/latest)** · macOS · Windows · Linux · [What changed in each version](CHANGELOG.md)
 
