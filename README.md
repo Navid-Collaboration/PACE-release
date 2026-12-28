@@ -62,8 +62,7 @@ How PACE runs:
 - PACE can be open in only one browser tab at a time. If it asks, choose **Use PACE here** to close the other one.
 - PACE shuts itself down a few seconds after its last browser tab closes, even in the middle of a calibration. **Shut down PACE** (bottom of the sidebar) shuts it down at once. Shut it down before you move or delete the folder you unzipped it into.
 - Starting PACE again always starts fresh: any PACE that is still running is shut down first. To update, download the new file and start it.
-- PACE keeps its settings, results and log (`pace.log`) in `~/Library/Application Support/PACE` on macOS, and next to the program on Windows and Linux (so give the Windows program a folder it can write to, not Program Files). Set `PACE_HOME` to use another folder.
-- On Linux, run `PACE-Linux-x64/PACE --install-desktop` once to add PACE to the applications menu.
+- PACE keeps its settings and results in `~/Library/Application Support/PACE` on macOS, and next to the program on Windows and Linux (so give the Windows program a folder it can write to, not Program Files). Set `PACE_HOME` to use another folder.
 
 ### macOS first launch
 
@@ -89,7 +88,7 @@ Export an `.ady` file from the Audyssey MultEQ Editor app, then load it in **Set
 
 Check that the detected layout is the AVR setup you mean to calibrate. If it is not, stop and make sure you loaded the right file.
 
-**Advanced** (in Setup) holds **Import REW measurements**, **Import configuration**, **Reset setup to defaults** and **Export ADY measurements (ZIP)**.
+**Advanced** (in Setup) holds **Import REW measurements**, **Import configuration**, **Reset setup to defaults** and **Export ADY measurements**. **Import configuration** also loads a PEQ filter file.
 
 ### 2. Global: target curve and options
 
@@ -107,13 +106,15 @@ All changes take effect on the results live.
 
 ![A speaker card after the run](images/speaker-card.png)
 
-Each speaker gets a card with its trim, distance and crossover, and one chart: the equalized **After** response and the **Target**, with **Before** and the EQ **Filter** dimmed behind them. The faint vertical line marks the transition frequency of the Auto Target Curve, and the shaded area is the part of the range that is not equalized.
+Each speaker gets a card with its trim, distance and crossover, and one chart: the equalized **After** response and the **Target**, with **Before** and the EQ **Filter** dimmed behind them. The yellow vertical line marks the transition frequency of the Auto Target Curve, and the shaded area is the part of the range that is not equalized.
 
 A speaker whose polarity may be reversed shows a warning with an **Invert** button.
 
 ![A subwoofer card](images/subwoofer-card.png)
 
 Subwoofer cards also draw the system slope and the bass fill between it and the subwoofer target. With several subwoofers, the combined sub has the chart and each sub has its own card with its trim and distance.
+
+**Sync** on a speaker's card edits speakers together: a curve or PEQ change on one reaches the others. The front three, the other ear-level speakers and the heights start synced. Open **Sync** to add or remove a speaker.
 
 **Load curve** gives a card its own target curve. **Edit curve and PEQ** opens the editor:
 
@@ -125,9 +126,9 @@ Subwoofer cards also draw the system slope and the bass fill between it and the 
 - The PEQ list below the chart has **Add filter** and **Clear**. A filter's **On** box switches it off without deleting it.
 - The chart redraws from PACE's answer a moment after each edit.
 
-### 5. Tactile
+### 5. Tactile Transducer
 
-If your receiver has a free subwoofer output, you can **Add** a tactile transducer here, with its own trim and distance, which are written to the ADY.
+If your receiver has a free subwoofer output, you can **Add** a tactile transducer here, with its own trim and distance, which are written to the ADY. If no output is free, this step is grayed out.
 
 ### 6. Crossovers
 
@@ -141,7 +142,7 @@ PACE picks a crossover for each speaker. To change one, drag the crossover line 
 
 - **Optimized ADY**: the final ADY, made when you download it, with all your live edits included. You can rename it first.
 - **Calibration report and log**: an HTML report of the run (target curve, PEQ, speaker settings, crossover choices) that ends with the full run log.
-- **Configuration**: your setup, which you can bring back later with **Import configuration** after loading the same ADY.
+- **Configuration**: your setup, including crossovers you changed and speakers you inverted, which you can bring back later with **Import configuration** after loading the same ADY.
 - **Export to REW**: sends the results to REW (optional, see below).
 
 ## After the calibration
@@ -158,8 +159,8 @@ Things worth knowing:
 
 PACE never contacts REW while it calibrates. REW is only used to bring in your own measurements or to take results out:
 
-- **Import REW measurements** (Setup > Advanced) calibrates from your own measurements in place of the ADY's. If REW already holds exactly the measurements for this ADY, PACE recognizes them when the ADY loads and skips the import.
-- **Export to REW** (Downloads) sends the calibrated results to REW for review.
+- **Import REW measurements** (Setup > Advanced) calibrates from your own measurements in place of the ADY's. Name each measurement in REW by its channel and end with the mic position: `C0` for the main seat, then `C1`, `C2`.
+- **Export to REW** (Downloads) clears the measurements in REW, after asking you, and then sends the calibrated results for review. Save any REW measurements you want to keep first. The responses are shown with 1/6 octave smoothing; filters and target curves are not smoothed.
 
 For either, open REW and enable its API server (PACE looks for it at `http://localhost:4735`). Target curves are set in PACE, not in REW: PACE ignores REW's house curve and leaves it cleared.
 
@@ -173,7 +174,7 @@ To restore the macOS default, run the same command with `NO` at the end and rest
 
 ## FAQ and troubleshooting
 
-**PACE did not open in my browser.** Open `http://127.0.0.1:8765/prototype/pace-ui/index.html?fetchMode=proxy` yourself. If PACE could not start at all it shows a message box with the reason, and `pace.log` in its folder has more detail (see Install and start).
+**PACE did not open in my browser.** Open `http://127.0.0.1:8765/prototype/pace-ui/index.html?fetchMode=proxy` yourself. If PACE could not start at all it shows a message box with the reason.
 
 **It says PACE is open in another tab.** PACE can be open in one tab or window at a time. Choose **Use PACE here** to close the other one.
 
