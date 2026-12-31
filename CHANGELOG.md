@@ -29,6 +29,7 @@ Fixed:
 - A target curve edited and put back with Audyssey filtering no longer leaves that speaker's PACE filtering EQ made for the edited curve.
 - Export to REW with Audyssey filtering on now sends each speaker's measured response and the target curve Audyssey will follow. It used to send the PACE filtering results.
 - Export to REW after switching Avoid SW polarity inversion, a speaker's polarity or Dialogue Enhancer now sends the final curves of the switched calibration. It used to send the ones from before the switch.
+- The log in the saved report no longer lists the settings from before your changes, such as Dialogue Enhancer off when you turned it on later. The report's Options show the settings of your ADY.
 
 ## v2.2.0
 
