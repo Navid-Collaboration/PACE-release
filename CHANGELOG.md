@@ -2,6 +2,32 @@
 
 What changed in each version of PACE, newest first.
 
+## v2.2.1
+
+New:
+
+- Progress is a circle on each graph, with the percentage and the current step inside. It shows during a calibration, after an edit and after a filtering switch, and the graph stays in view behind it.
+- Every card shows its target curve and counts its PEQ filters. "(modified)" marks a target curve that was edited.
+- The Global card always shows the system slope and the transition frequency.
+- PACE has its own icon on Windows and Mac, and Windows shows its version in the file's properties. On Linux, `add-to-apps-menu.sh` in the PACE folder adds PACE to your apps menu.
+
+Changed:
+
+- Crossover override is now called Crossovers. The crossovers are shown only there, no longer on the speaker cards.
+- PACE picks crossovers by avoiding dips where the speaker and sub meet, so some picks can differ from 2.2.0.
+- Speakers and subwoofers are timed from where their sound first rises, so distances can differ from 2.2.0.
+- With several subwoofers, each one's trim and distance are on the one subwoofer card.
+- Choosing a speaker or a smoothing in Crossovers keeps that drop-down selected. Click the chart to move the crossover.
+- The empty space in the Global, speaker and Crossovers cards is gone.
+- The Mac and Linux downloads are smaller.
+
+Fixed:
+
+- Switching between PACE filtering and Audyssey filtering after a calibration no longer makes you wait. PACE prepares both in the background.
+- Trims are the same with PACE filtering and Audyssey filtering. With PACE filtering they can differ slightly from 2.2.0.
+- With Audyssey filtering, crossovers now update after every PEQ and target curve edit.
+- A target curve edited and put back with Audyssey filtering no longer leaves that speaker's PACE filtering EQ made for the edited curve.
+
 ## v2.2.0
 
 New:
